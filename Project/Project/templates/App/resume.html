@@ -3,110 +3,373 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Vineet Kumar Singh - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .resume-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            opacity: 0.9;
+        }
+
+        header a {
+            color: #3498db;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        header a:hover {
+            color: #5dade2;
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 40px;
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #3498db;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: #e74c3c;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            color: #34495e;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+
+        article {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 4px solid #3498db;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        article:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        article h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        article p {
+            margin-bottom: 10px;
+        }
+
+        article strong {
+            color: #e74c3c;
+            font-weight: 600;
+        }
+
+        article a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        article a:hover {
+            color: #2980b9;
+            text-decoration: underline;
+        }
+
+        #skills p {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 500;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            padding: 8px 0;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        ul li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: #3498db;
+            font-weight: bold;
+        }
+
+        #education p {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border-left: 4px solid #27ae60;
+        }
+
+        #education strong {
+            color: #2c3e50;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .resume-container {
+                border-radius: 10px;
+            }
+
+            header {
+                padding: 30px 20px;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            main {
+                padding: 30px 20px;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            article {
+                padding: 20px;
+            }
+
+            #skills p {
+                font-size: 1rem;
+                padding: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            header p {
+                font-size: 0.9rem;
+            }
+
+            main {
+                padding: 20px 15px;
+            }
+
+            article {
+                padding: 15px;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .resume-container {
+                box-shadow: none;
+                border-radius: 0;
+            }
+
+            header {
+                background: #2c3e50 !important;
+                -webkit-print-color-adjust: exact;
+                color-adjust: exact;
+            }
+
+            #skills p {
+                background: #667eea !important;
+                -webkit-print-color-adjust: exact;
+                color-adjust: exact;
+            }
+        }
+    </style>
 </head>
 <body>
-<header>
-<h1>Vineet Kumar Singh</h1>
-<p>B.Tech CSE Student • Aspiring Full‑Stack Web Developer</p>
-<p>
-Phagwara, Punjab, India • <a href="tel:+919999999999">+91 99999 99999</a> •
-<a href="mailto:vineetkr769@gmail.com">vineetkr769@gmail.com</a> •
-<a href="https://github.com/vineetkrsingh769">github.com/vineetkrsingh769</a> •
-<a href="https://linkedin.com/in/vineet-singh769">linkedin.com/in/vineet-singh769</a>
-</p>
-</header>
+<div class="resume-container">
+    <header>
+        <h1>Vineet Kumar Singh</h1>
+        <p>B.Tech CSE Student • Aspiring Full‑Stack Web Developer</p>
+        <p>
+            Phagwara, Punjab, India <br>• <a href="tel:+919999999999">+91 99999 99999</a> <br>•
+            <a href="mailto:vineetkr769@gmail.com">vineetkr769@gmail.com</a> <br>•
+            <a href="https://github.com/vineetkrsingh769">github.com/vineetkrsingh769</a> <br>•
+            <a href="https://linkedin.com/in/vineet-singh769">linkedin.com/in/vineet-singh769</a>
+        </p>
+    </header>
 
+    <main>
+        <section id="summary">
+            <h2>Professional Summary</h2>
+            <p>
+                B.Tech Computer Science and Engineering student at Lovely Professional University (CGPA 7.21, expected graduation 2026). Focused on modern web development using React, Node.js, and databases. Built projects like JobHunt and FitGrocery. Skilled in DSA, SQL, and problem solving with certifications in Full Stack Development, DSA, and C++.
+            </p>
+        </section>
 
-<main>
-<section id="summary">
-<h2>Professional Summary</h2>
-<p>
-B.Tech Computer Science and Engineering student at Lovely Professional University (CGPA 7.21, expected graduation 2026). Focused on modern web development using React, Node.js, and databases. Built projects like JobHunt and FitGrocery. Skilled in DSA, SQL, and problem solving with certifications in Full Stack Development, DSA, and C++.
-</p>
-</section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <article>
+                <h3>JobHunt</h3>
+                <p><strong>Stack:</strong> React, Redux Toolkit, Node.js, Express, MongoDB</p>
+                <p>A job search platform that allows users to manage job applications and track progress.</p>
+                <p>
+                    Links: <a href="https://github.com/vineetkrsingh769">Repo</a>
+                </p>
+            </article>
 
+            <article>
+                <h3>FitGrocery</h3>
+                <p><strong>Stack:</strong> React, Tailwind CSS, Node.js</p>
+                <p>Web app to help users plan grocery shopping based on fitness and diet goals.</p>
+                <p>
+                    Links: <a href="https://github.com/vineetkrsingh769">Repo</a>
+                </p>
+            </article>
+        </section>
 
-<section id="projects">
-<h2>Projects</h2>
-<article>
-<h3>JobHunt</h3>
-<p><strong>Stack:</strong> React, Redux Toolkit, Node.js, Express, MongoDB</p>
-<p>A job search platform that allows users to manage job applications and track progress.</p>
-<p>
-Links: <a href="https://github.com/vineetkrsingh769">Repo</a>
-</p>
-</article>
+        <section id="skills">
+            <h2>Skills</h2>
+            <p>
+                C++, C, JavaScript, HTML5, CSS3, React, Redux Toolkit, Node.js, Express.js, Tailwind CSS, MongoDB, MySQL, Git, Docker
+            </p>
+        </section>
 
+        <section id="education">
+            <h2>Education</h2>
+            <p>
+                <strong>B.Tech in Computer Science &amp; Engineering</strong><br />
+                Lovely Professional University, Punjab, India — Aug 2022 – 2026<br />
+                CGPA: 7.21/10
+            </p>
+            <p>
+                <strong>Intermediate (2021–2022)</strong><br />
+                Kendriya Vidyalaya No. 1 AFS Agra — 71%
+            </p>
+            <p>
+                <strong>Matriculation (2019–2020)</strong><br />
+                Kendriya Vidyalaya No. 1 AFS Agra — 64%
+            </p>
+        </section>
 
-<article>
-<h3>FitGrocery</h3>
-<p><strong>Stack:</strong> React, Tailwind CSS, Node.js</p>
-<p>Web app to help users plan grocery shopping based on fitness and diet goals.</p>
-<p>
-Links: <a href="https://github.com/vineetkrsingh769">Repo</a>
-</p>
-</article>
-</section>
+        <section id="certifications">
+            <h2>Certifications</h2>
+            <ul>
+                <li>Full Stack Development — GeeksforGeeks</li>
+                <li>DSA — Coding Spoon</li>
+                <li>C++, Node.js, Web Development — Coursera</li>
+            </ul>
+        </section>
 
+        <section id="achievements">
+            <h2>Achievements</h2>
+            <ul>
+                <li>Completed multiple certifications in web development and DSA.</li>
+                <li>Built and deployed full‑stack projects during B.Tech.</li>
+            </ul>
+        </section>
 
-<section id="skills">
-<h2>Skills</h2>
-<p>
-C++, C, JavaScript, HTML5, CSS3, React, Redux Toolkit, Node.js, Express.js, Tailwind CSS, MongoDB, MySQL, Git, Docker
-</p>
-</section>
-
-
-<section id="education">
-<h2>Education</h2>
-<p>
-<strong>B.Tech in Computer Science &amp; Engineering</strong><br />
-Lovely Professional University, Punjab, India — Aug 2022 – 2026<br />
-CGPA: 7.21/10
-</p>
-<p>
-<strong>Intermediate (2021–2022)</strong><br />
-Kendriya Vidyalaya No. 1 AFS Agra — 71%
-</p>
-<p>
-<strong>Matriculation (2019–2020)</strong><br />
-Kendriya Vidyalaya No. 1 AFS Agra — 64%
-</p>
-</section>
-
-
-<section id="certifications">
-<h2>Certifications</h2>
-<ul>
-<li>Full Stack Development — GeeksforGeeks</li>
-<li>DSA — Coding Spoon</li>
-<li>C++, Node.js, Web Development — Coursera</li>
-</ul>
-</section>
-
-
-<section id="achievements">
-<h2>Achievements</h2>
-<ul>
-<li>Completed multiple certifications in web development and DSA.</li>
-<li>Built and deployed full‑stack projects during B.Tech.</li>
-</ul>
-</section>
-
-
-<section id="additional">
-<h2>Additional</h2>
-<ul>
-<li><strong>Languages:</strong> English (Fluent), Hindi (Native)</li>
-<li><strong>Hobbies:</strong> Gym, coding challenges, building projects</li>
-</ul>
-</section>
-</main>
-
-
-<footer>
-<p>Last updated: August 2025</p>
-</footer>
+        <section id="additional">
+            <h2>Additional</h2>
+            <ul>
+                <li><strong>Languages:</strong> English (Fluent), Hindi (Native)</li>
+                <li><strong>Hobbies:</strong> Gym, coding challenges, building projects</li>
+            </ul>
+        </section>
+    </main>
+</div>
 </body>
 </html>
